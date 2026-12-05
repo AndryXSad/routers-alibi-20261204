@@ -10,9 +10,11 @@ MAKEFUN_OUTPUT_DIR when set, else /output (the sandbox default).
 
 import os
 
-LINE = (
-    "I cut you off the second your boss said 'quick question' "
-    "\u2014 that wasn't a crash, that was a rescue. You're welcome."
+LINE = "".join(
+    [
+        "I cut you off the second your boss said 'quick question' ",
+        "\u2014 that wasn't a crash, that was a rescue. You're welcome.",
+    ]
 )
 
 
